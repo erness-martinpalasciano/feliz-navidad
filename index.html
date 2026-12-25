@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feliz Navidad Tricampeón</title><link rel="stylesheet" href="lib/fuente.css">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#02040c;font-family:Cartel,Georgia,serif}
+body{display:flex;flex-direction:column}
+header{border:3px solid #e8bd4a;text-align:center;line-height:1.15;box-shadow:0 4px 22px #000}
+header div{display:flex;justify-content:center;align-items:center;gap:3vw;white-space:nowrap}
+.a{background:linear-gradient(#061b55,#0d3593);color:#ffd766;font-size:min(7vw,5vh);text-shadow:1px 1px #8a5a0c,2px 2px #8a5a0c,3px 3px #000}
+.o{background:linear-gradient(#c99325,#ffeb9c 45%,#c58c1d);border-block:3px double #061b55;font-size:min(11.5vw,9vh);color:#0c318f;-webkit-text-stroke:1px #fff5cc;text-shadow:1px 1px #06205f,2px 2px #06205f,3px 3px #06205f,4px 4px #041338,5px 5px #041338,7px 8px 6px #0006}
+.a.b{font-size:min(4vw,2.6vh)}
+main{flex:1;position:relative;min-height:0}canvas{display:block;touch-action:none}
+nav{position:absolute;bottom:10px;width:100%;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+button,label{font:14px Georgia,serif;color:#ffe7a0;background:#0a1d55dd;border:1px solid #e8bd4a;border-radius:20px;padding:9px 14px;cursor:pointer}
+.g{touch-action:none;user-select:none;-webkit-user-select:none;min-width:44px}
+</style>
+<header><div class="a">Feliz Navidad</div><div class="o">Tricampeón</div><div class="a b">༺ ✦ ❖ ✦ ༻</div></header>
+<main><nav><button class="g" data-d="-1" aria-label="Girar a la izquierda">◀</button><button class="g" data-d="1" aria-label="Girar a la derecha">▶</button><button id="r">Vista completa</button><button id="p">Pausar giro</button><label>Poner mis fotos<input id="f" type="file" accept="image/*" multiple hidden></label></nav></main>
+<script src="lib/three.min.js"></script><script src="fotos.js"></script><script src="app.js"></script>

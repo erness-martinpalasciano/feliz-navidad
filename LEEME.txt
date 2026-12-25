@@ -1,0 +1,4 @@
+1) Descomprimí todo el ZIP.
+2) Abrí index.html con Chrome, Edge o Firefox (no hace falta internet).
+Controles: rueda o pellizco = zoom; clic/toque = acercar; arrastrar = girar y subir/bajar; flechas izquierda/derecha o botones ◀ ▶ = girar;
+"Vista completa" vuelve al encuadre; "Poner mis fotos" llena las polaroids (se cargan cada vez que abrís la página).
